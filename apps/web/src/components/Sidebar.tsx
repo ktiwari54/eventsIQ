@@ -67,6 +67,7 @@ function NavLinks({ pathname }: { pathname: string }) {
               <Link
                 key={item.href}
                 href={item.href}
+
                 className={`flex items-center gap-2 px-4 py-2.5 text-[13px] border-l-2 transition-colors ${
                   active
                     ? "text-accent border-accent bg-accent/10 font-semibold"
